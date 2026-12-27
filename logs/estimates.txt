@@ -1,0 +1,41 @@
+Part 1: exact counts
+ok    d=20 sigma=1.5 m=4: (6) holds for 45 values of S in [1,96]
+ok       S=66: ln K = 45.94 <= 50.89 (7)
+ok       ln|A| = 36.18 <= ln K
+ok       w=5: ln L = 26.54 <= 47.73 (8)
+ok    d=40 sigma=2.0 m=6: (6) holds for 120 values of S in [8,308]
+ok       S=218: ln K = 103.21 <= 110.20 (7)
+ok       ln|A| = 85.71 <= ln K
+ok       w=12: ln L = 58.18 <= 105.79 (8)
+ok    d=60 sigma=2.5 m=8: (6) holds for 237 values of S in [64,680]
+ok       S=491: ln K = 167.58 <= 175.86 (7)
+ok       ln|A| = 142.65 <= ln K
+ok       w=20: ln L = 91.33 <= 167.89 (8)
+ok    d=100 sigma=3.0 m=9: (6) holds for 425 values of S in [350,1420]
+ok       S=1098: ln K = 294.84 <= 305.89 (7)
+ok       ln|A| = 255.35 <= ln K
+ok       w=30: ln L = 148.33 <= 264.48 (8)
+ok    d=150 sigma=2.0 m=7: (6) holds for 250 values of S in [257,941]
+ok       S=724: ln K = 384.84 <= 406.19 (7)
+ok       ln|A| = 325.49 <= ln K
+ok       w=50: ln L = 231.52 <= 419.72 (8)
+ok    d=200 sigma=4.0 m=13: (6) holds for 1115 values of S in [1708,4635]
+ok       S=3731: ln K = 644.09 <= 659.98 (7)
+ok       ln|A| = 569.23 <= ln K
+ok       w=60: ln L = 299.00 <= 528.95 (8)
+ok    control: (8) without the factor 4 is violated for d=200, w=60
+ok    sigma=1.0: sums against integrals (4), (5)
+ok    sigma=2.3: sums against integrals (4), (5)
+ok    sigma=7.7: sums against integrals (4), (5)
+ok    sigma=31.0: sums against integrals (4), (5)
+ok    sigma=400.0: sums against integrals (4), (5)
+Part 2: constant R = ln(book) lnln n / ln n from the explicit bounds, n = e^lambda K, best sigma and m of a grid
+d=10^8  lambda = 5: R = 4.099 at ln n = 2.9e+08   lambda = d^(1/6) ln d: R = 8.566 at ln n = 2.9e+08
+d=10^10  lambda = 5: R = 3.292 at ln n = 3.64e+10   lambda = d^(1/6) ln d: R = 5.497 at ln n = 2.9e+10
+d=10^12  lambda = 5: R = 2.786 at ln n = 4.53e+12   lambda = d^(1/6) ln d: R = 4.528 at ln n = 3.33e+12
+d=10^14  lambda = 5: R = 2.498 at ln n = 5.44e+14   lambda = d^(1/6) ln d: R = 3.871 at ln n = 4.08e+14
+d=10^16  lambda = 5: R = 2.322 at ln n = 6.36e+16   lambda = d^(1/6) ln d: R = 3.434 at ln n = 4.76e+16
+d=10^18  lambda = 5: R = 2.199 at ln n = 7.51e+18   lambda = d^(1/6) ln d: R = 3.149 at ln n = 5.44e+18
+ok    R decreases along both columns
+limits: 2 ln 2 = 1.3863, (12/5) ln 2 = 1.6636
+ALL PASS

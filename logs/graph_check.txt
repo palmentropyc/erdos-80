@@ -1,0 +1,72 @@
+ok    d=2 S=25 m=5 w=7: |A|=12 |C|=20 K=197 L=89 A-B edges 40; books 1..1, 1 <= book <= L
+ok       |A| <= K and |C| <= K
+ok       |<a,c-a>| <= w and |e|^2 = 2<a,b> - 2<a,c-a> <= 4w on all 40 triangles
+ok       missing fraction of A-B pairs 0.7222 <= 2 exp(-w^2/(2 m^2 S))
+ok       blow-up t=3: 92 vertices, 360 A-B edges, books 1..3 <= 3L
+ok    d=3 S=9 m=3 w=0: |A|=30 |C|=36 K=341 L=1 A-B edges 120; books 1..1, 1 <= book <= L
+ok       |A| <= K and |C| <= K
+ok       |<a,c-a>| <= w and |e|^2 = 2<a,b> - 2<a,c-a> <= 4w on all 120 triangles
+ok       missing fraction of A-B pairs 0.8667 <= 2 exp(-w^2/(2 m^2 S))
+ok       blow-up t=3: 216 vertices, 1080 A-B edges, books 1..3 <= 3L
+ok    d=3 S=14 m=3 w=2: |A|=48 |C|=156 K=751 L=93 A-B edges 480; books 1..2, 1 <= book <= L
+ok       |A| <= K and |C| <= K
+ok       |<a,c-a>| <= w and |e|^2 = 2<a,b> - 2<a,c-a> <= 4w on all 576 triangles
+ok       missing fraction of A-B pairs 0.7917 <= 2 exp(-w^2/(2 m^2 S))
+ok       blow-up t=3: 444 vertices, 4320 A-B edges, books 1..6 <= 3L
+ok    d=3 S=14 m=3 w=5: |A|=48 |C|=318 K=1021 L=389 A-B edges 1056; books 1..3, 1 <= book <= L
+ok       |A| <= K and |C| <= K
+ok       |<a,c-a>| <= w and |e|^2 = 2<a,b> - 2<a,c-a> <= 4w on all 1920 triangles
+ok       missing fraction of A-B pairs 0.5417 <= 2 exp(-w^2/(2 m^2 S))
+ok       blow-up t=3: 606 vertices, 9504 A-B edges, books 1..9 <= 3L
+ok    d=3 S=26 m=5 w=4: |A|=72 |C|=260 K=1935 L=257 A-B edges 816; books 1..3, 1 <= book <= L
+ok       |A| <= K and |C| <= K
+ok       |<a,c-a>| <= w and |e|^2 = 2<a,b> - 2<a,c-a> <= 4w on all 1344 triangles
+ok       missing fraction of A-B pairs 0.8426 <= 2 exp(-w^2/(2 m^2 S))
+ok       blow-up t=3: 692 vertices, 7344 A-B edges, books 1..9 <= 3L
+ok    d=3 S=26 m=4 w=4: |A|=48 |C|=108 K=1935 L=257 A-B edges 288; books 1..2, 1 <= book <= L
+ok       |A| <= K and |C| <= K
+ok       |<a,c-a>| <= w and |e|^2 = 2<a,b> - 2<a,c-a> <= 4w on all 384 triangles
+ok       missing fraction of A-B pairs 0.8750 <= 2 exp(-w^2/(2 m^2 S))
+ok       blow-up t=3: 396 vertices, 2592 A-B edges, books 1..6 <= 3L
+ok    d=4 S=10 m=3 w=0: |A|=144 |C|=144 K=2041 L=1 A-B edges 1440; books 1..1, 1 <= book <= L
+ok       |A| <= K and |C| <= K
+ok       |<a,c-a>| <= w and |e|^2 = 2<a,b> - 2<a,c-a> <= 4w on all 1440 triangles
+ok       missing fraction of A-B pairs 0.9306 <= 2 exp(-w^2/(2 m^2 S))
+ok       blow-up t=3: 1008 vertices, 12960 A-B edges, books 1..3 <= 3L
+ok    d=4 S=10 m=3 w=1: |A|=144 |C|=744 K=2585 L=89 A-B edges 4896; books 1..6, 1 <= book <= L
+ok       |A| <= K and |C| <= K
+ok       |<a,c-a>| <= w and |e|^2 = 2<a,b> - 2<a,c-a> <= 4w on all 10080 triangles
+ok       missing fraction of A-B pairs 0.7639 <= 2 exp(-w^2/(2 m^2 S))
+ok       blow-up t=3: 1608 vertices, 44064 A-B edges, books 1..18 <= 3L
+ok    d=4 S=10 m=3 w=2: |A|=144 |C|=864 K=2873 L=321 A-B edges 6048; books 1..8, 1 <= book <= L
+ok       |A| <= K and |C| <= K
+ok       |<a,c-a>| <= w and |e|^2 = 2<a,b> - 2<a,c-a> <= 4w on all 18720 triangles
+ok       missing fraction of A-B pairs 0.7083 <= 2 exp(-w^2/(2 m^2 S))
+ok       blow-up t=3: 1728 vertices, 54432 A-B edges, books 1..24 <= 3L
+ok    d=4 S=10 m=2 w=2: |A|=96 |C|=656 K=2873 L=321 A-B edges 2880; books 1..8, 1 <= book <= L
+ok       |A| <= K and |C| <= K
+ok       |<a,c-a>| <= w and |e|^2 = 2<a,b> - 2<a,c-a> <= 4w on all 8064 triangles
+ok       missing fraction of A-B pairs 0.6875 <= 2 exp(-w^2/(2 m^2 S))
+ok       blow-up t=3: 1232 vertices, 25920 A-B edges, books 1..24 <= 3L
+ok    d=4 S=18 m=4 w=3: |A|=312 |C|=2736 K=9057 L=761 A-B edges 25488; books 1..9, 1 <= book <= L
+ok       |A| <= K and |C| <= K
+ok       |<a,c-a>| <= w and |e|^2 = 2<a,b> - 2<a,c-a> <= 4w on all 79056 triangles
+ok       missing fraction of A-B pairs 0.7382 <= 2 exp(-w^2/(2 m^2 S))
+ok    d=5 S=5 m=2 w=0: |A|=112 |C|=560 K=1903 L=1 A-B edges 2080; books 1..1, 1 <= book <= L
+ok       |A| <= K and |C| <= K
+ok       |<a,c-a>| <= w and |e|^2 = 2<a,b> - 2<a,c-a> <= 4w on all 2080 triangles
+ok       missing fraction of A-B pairs 0.8342 <= 2 exp(-w^2/(2 m^2 S))
+ok       blow-up t=3: 1232 vertices, 18720 A-B edges, books 1..3 <= 3L
+ok    d=5 S=5 m=2 w=1: |A|=112 |C|=1160 K=2863 L=221 A-B edges 6240; books 1..10, 1 <= book <= L
+ok       |A| <= K and |C| <= K
+ok       |<a,c-a>| <= w and |e|^2 = 2<a,b> - 2<a,c-a> <= 4w on all 19200 triangles
+ok       missing fraction of A-B pairs 0.5026 <= 2 exp(-w^2/(2 m^2 S))
+ok       blow-up t=3: 1832 vertices, 56160 A-B edges, books 1..30 <= 3L
+ok    d=5 S=8 m=2 w=2: |A|=200 |C|=3170 K=9905 L=1093 A-B edges 17520; books 1..9, 1 <= book <= L
+ok       |A| <= K and |C| <= K
+ok       |<a,c-a>| <= w and |e|^2 = 2<a,b> - 2<a,c-a> <= 4w on all 30320 triangles
+ok       missing fraction of A-B pairs 0.5620 <= 2 exp(-w^2/(2 m^2 S))
+ok    control: w=0 with C = all sums a+b is rejected (L=1, books 0..10)
+ok    control: w=0 with three norms instead of one sphere is rejected (L=1, books 0..9)
+ok    control: after deleting one vertex of C some edge has no triangle (books (0, 1))
+ALL PASS
